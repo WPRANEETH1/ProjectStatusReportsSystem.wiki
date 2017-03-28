@@ -68,4 +68,24 @@ o	Before applying a change to the data files, MongoDB writes the change operatio
 o	There is an up-to 100 millisecond window between journal commits where the write operation is not fully durable. 
 o	Requiring journaled write concern in a replica set only requires a journal commit of the write operation to the primary of the set regardless of the level of replica acknowledged write concern.
 
+![Main dashboard of current user](https://github.com/WPRANEETH1/ProjectStatusReportsSystem/blob/master/src/main/resources/projecteimage/22.png)
+
+Main dashboard of current user
+
+![](https://github.com/WPRANEETH1/ProjectStatusReportsSystem/blob/master/src/main/resources/projecteimage/33.png)
+
+Pie chart
+
+
+https://github.com/WPRANEETH1/ProjectStatusReportsSystem/blob/master/src/main/resources/projecteimage/44.png
+
+functional sheet
+
+https://github.com/WPRANEETH1/ProjectStatusReportsSystem/blob/master/src/main/resources/projecteimage/5555.png
+
+Site List
+
+https://github.com/WPRANEETH1/ProjectStatusReportsSystem/blob/master/src/main/resources/projecteimage/1.png
+
+Project Root Structure.
 
